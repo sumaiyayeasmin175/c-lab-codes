@@ -30,7 +30,7 @@ int main ()
      cout << endl;
 
      char t,s;
-     t = 'T', s = 'S';
+     t = 'N', s = 'E';
      cout << "Before Swap Values: " << t << " , " << s << endl;
      swapValues (t,s);
        cout << "After Swap Values: " << t << " , " << s << endl;

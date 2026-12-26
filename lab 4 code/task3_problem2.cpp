@@ -20,7 +20,7 @@ class SmartHomeController: public SecurityDevice, public EnvironmentalDevice
         void showDetails()
         {
             cout << " Smart Home Controller" << endl;
-            cout << "Device Code Name: " << deviceCode << endl;
+            cout << "Device Code No: " << deviceCode << endl;
         }
 };
 

@@ -7,7 +7,7 @@ class Employee
         {
             cout << "Employee Responsiblities" << endl;
         }
-};
+}; 
 
 class Teacher: virtual public Employee
  {

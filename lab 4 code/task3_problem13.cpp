@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-
+ 
 template < typename T >
 
 T secondLargest( T arr[], int n)

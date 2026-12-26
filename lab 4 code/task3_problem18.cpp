@@ -17,14 +17,13 @@ class Person
         cout << "ID No: " << id << endl;
         cout << "Name: " << name << endl;
     }    
-          
 };
 class AcademicStaff: virtual public Person
 {
     public:
      AcademicStaff(string id, string name) : Person ( id,name) {}
 };
-class AdministrativeStaff:virtual public Person
+class AdministrativeStaff: virtual public Person
 {
     public:
     AdministrativeStaff(string id, string name) : Person ( id,name) {}

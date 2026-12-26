@@ -17,7 +17,6 @@ class BankAccount
             temp.balance = balance + obj.balance;
             return temp;
         }
-
         void showResult ()
         {
             cout << "New Balance: " << balance << endl;
